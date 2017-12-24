@@ -1,6 +1,4 @@
-Proof of concepts:  
-  
-Bulky stochastic mean reversion POC:  
+Bulky stochastic mean reversion Proof of Concept:  
 https://www.quantopian.com/algorithms/5886ae9c92772f000d5bf0b4  
   
 TWS API Guides:  
