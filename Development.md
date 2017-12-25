@@ -18,3 +18,15 @@ Name/status/date: Created 12/24/2017
 * Add TWS API version check to system sanity checks.  The TWS API version can be queried with ibapi.get_version_string().  The TWS API version string should be 9.73.2.  
 Name/status/date: Created 12/24/2017  
   
+* Add TWS server version check to system sanity checks.  The TWS server version can be queried with: EClient.serverVersion.  
+Name/status/date: Created 12/25/2017  
+
+* Collect 150 day historical data for SPY in a new file lib/data.py using Google Finance API.  
+Reference: https://chrisconlan.com/download-historical-stock-data-google-r-python/  
+Name/status/date: Created 12/25/2017  
+**NEXT**: store 150-day historical data locally in a database
+
+* Calculate slowk and slowd stochastics of SPY in a new file lib/calculations.py  
+Reference: https://stackoverflow.com/questions/30261541/slow-stochastic-implementation-in-python-pandas  
+Name/status/date: Created 12/25/2017  
+
