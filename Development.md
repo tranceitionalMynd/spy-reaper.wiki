@@ -15,3 +15,4 @@ Name/status/date: Created 12/24/2017
   
 * Add TWS API version check to system sanity checks.  Investigate how to query the API version and implement.  The TWS API version should be 973.05.  
 Name/status/date: Created 12/24/2017  
+  
