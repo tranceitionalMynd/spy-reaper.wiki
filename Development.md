@@ -27,7 +27,7 @@ Reference: https://chrisconlan.com/download-historical-stock-data-google-r-pytho
 Name/status/date: Created 12/25/2017  
 **NEXT**: store 150-day historical data locally in a database
 
-* Calculate slowk and slowd stochastics using historical data for SPY in a new file lib/calculations.py  
+* Calculate slowk and slowd stochastics using historical data for SPY in a new file lib/formulas.py  
 Reference: https://stackoverflow.com/questions/30261541/slow-stochastic-implementation-in-python-pandas  
 Name/status/date: Created 12/25/2017  
   
@@ -37,7 +37,39 @@ Name/status/date: Created 12/25/2017
 * Add a unit test which uses sample historical data with known slowk,slowd values.  Assert that Stock.slow_stochastics calculates slowk,slowd correctly.  
 Name/status/date: Created 12/25/2017  
   
-* Add a class Account definition in new file lib/account.py.  Class initialization accepts a ClientApp instance as a parameter, which it stores as self.client_app.  Add a method Account.stock_history(), which returns a list of stock transactions in chronological order.  Add a member, Stock.transactions, which stores the result of account.stock_history() in Stock.__init__(), add client_app as a parameter to Stock.__init__().  
+* Add a class Account definition in new file lib/account.py.  Class initialization accepts a ClientApp instance as a parameter, which it stores as self.client_app.  Add a method Account.stock_transactions(), which returns a list of stock transactions in chronological order.  Add a member, Stock.transactions, which stores the result of account.stock_transactions() in Stock.__init__().  Add client_app as a parameter to Stock.__init__() and store in Stock.client_app.  
 Name/status/date: Created 12/25/2017  
 
-* Add a method, stock.summary
+* Add a method, Stock.trading_shares(), which calculates the number of bought shares since the last sell.  The method returns the minimum of the number of bought shares and the number of currently owned shares.  
+Name/status/date: Created 12/25/2017  
+
+* Add a method, Stock.trading_price(), which calculates and returns the average price of the shares counted by Stock.trading_shares().  
+Name/status/date: Created 12/25/2017  
+  
+* Add a method, Stock.days_since_last_loss(), which returns the number of days which has passed since the last transaction which had negative returns.  
+Name/status/date: Created 12/25/2017  
+  
+* Add a method, Stock.last_close(), which returns the last closing price of the stock.  
+Name/status/date: Created 12/25/2017  
+  
+* Add a method, Account.margin_funds(), which returns the amount of margin funds available for trading.  
+Name/status/date: Created 12/25/2017
+  
+* Add a method, Account.cash_balance(), which returns the amount of tradeable cash in the account.  Tradeable cash excludes margin funds.  If the margin funds are greater than the amount of cash in the account, then account.cash_balance() includes unsettled funds, otherwise it excludes them.  
+Name/status/date: Created 12/25/2017  
+  
+* Add a method, Account.buying_power(margin_requirement, stop_loss, portfolio_percentage), which returns the maximum buying power for a single ticker based off of the following rules:  
+-  margin_requirement is an optional parameter. If not provided, portfolio_percentage must be < (remaining cash in portfolio / portfolio value)  
+-  The margin requirement must not be violated at the stop loss  
+-  The margin requirement is automatically adjusted based off of concentrated portfolio rules  
+Name/status/date: Created 12/25/2017  
+  
+* Add a method, Account.calculate_commissions(ticker, investment_type, shares), which predicts the cost of commissions for trading the specified number of shares of the specified type of investment.  Look up the current price per share if the commission can change based off of share price, and adjust the commission calculation accordingly.  
+Name/status/date: Created 12/25/2017  
+  
+* Add a function, target_shares(Stock, percentage) which calculates the number of shares to buy based off of:
+- Estimated commissions  
+- Desired portfolio percentage provided by the stock  
+- Margin requirements  
+- Rounding down to the nearest whole share  
+Name/status/date: Created 12/25/2017  
