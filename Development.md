@@ -31,6 +31,6 @@ Name/status/date: Created 12/25/2017
 Reference: https://stackoverflow.com/questions/30261541/slow-stochastic-implementation-in-python-pandas  
 Name/status/date: Created 12/25/2017  
   
-* Add class Stock definition in new file lib/stock.py.  Class initialization accepts a ticker symbol as a parameter.  On initialization, the Stock class will store its 150-day historical data in self.historical_data.  
+* Add class Stock definition in new file lib/stock.py.  Class initialization accepts a ticker symbol as a parameter.  On initialization, the Stock class will store its 150-day historical data in self.historical_data.  Add a method Stock.slow_stochastics(), which returns slowk,slowd.  
 Name/status/date: Created 12/25/2017  
 
