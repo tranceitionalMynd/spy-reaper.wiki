@@ -15,6 +15,6 @@ Currently available options should be:
 Reference: https://docs.python.org/3/library/unittest.html  
 Name/status/date: Created 12/24/2017  
   
-* Add TWS API version check to system sanity checks.  Investigate how to query the API version and implement.  The TWS API version should be 973.05.  
+* Add TWS API version check to system sanity checks.  The TWS API version can be queried with ibapi.get_version_string().  The TWS API version string should be 9.73.2.  
 Name/status/date: Created 12/24/2017  
   
