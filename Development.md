@@ -62,6 +62,7 @@ Name/status/date: Created 12/25/2017
 margin_requirement is an optional parameter. If not provided, portfolio_percentage must be < (remaining cash in portfolio / portfolio value)  
 The margin requirement must not be violated at the stop loss  
 The margin requirement is automatically adjusted based off of concentrated portfolio rules  
+Reference: https://ibkr.info/node/1124, https://www.investopedia.com/articles/investing/060314/guide-buying-etfs-margin.asp
 Name/status/date: Created 12/25/2017  
   
 * Add a method, Account.calculate_commissions(ticker, investment_type, shares), which predicts the cost of commissions for trading the specified number of shares of the specified type of investment.  Look up the current price per share if the commission can change based off of share price, and adjust the commission calculation accordingly.  
