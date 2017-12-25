@@ -59,17 +59,17 @@ Name/status/date: Created 12/25/2017
 Name/status/date: Created 12/25/2017  
   
 * Add a method, Account.buying_power(margin_requirement, stop_loss, portfolio_percentage), which returns the maximum buying power for a single ticker based off of the following rules:  
--  margin_requirement is an optional parameter. If not provided, portfolio_percentage must be < (remaining cash in portfolio / portfolio value)  
--  The margin requirement must not be violated at the stop loss  
--  The margin requirement is automatically adjusted based off of concentrated portfolio rules  
+margin_requirement is an optional parameter. If not provided, portfolio_percentage must be < (remaining cash in portfolio / portfolio value)  
+The margin requirement must not be violated at the stop loss  
+The margin requirement is automatically adjusted based off of concentrated portfolio rules  
 Name/status/date: Created 12/25/2017  
   
 * Add a method, Account.calculate_commissions(ticker, investment_type, shares), which predicts the cost of commissions for trading the specified number of shares of the specified type of investment.  Look up the current price per share if the commission can change based off of share price, and adjust the commission calculation accordingly.  
 Name/status/date: Created 12/25/2017  
   
 * Add a function, target_shares(Stock, percentage) which calculates the number of shares to buy based off of:
-- Estimated commissions  
-- Desired portfolio percentage provided by the stock  
-- Margin requirements  
-- Rounding down to the nearest whole share  
+Estimated commissions  
+Desired portfolio percentage provided by the stock  
+Margin requirements  
+Rounding down to the nearest whole share  
 Name/status/date: Created 12/25/2017  
