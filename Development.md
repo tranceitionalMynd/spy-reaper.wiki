@@ -27,7 +27,10 @@ Reference: https://chrisconlan.com/download-historical-stock-data-google-r-pytho
 Name/status/date: Created 12/25/2017  
 **NEXT**: store 150-day historical data locally in a database
 
-* Calculate slowk and slowd stochastics of SPY in a new file lib/calculations.py  
+* Calculate slowk and slowd stochastics using historical data for SPY in a new file lib/calculations.py  
 Reference: https://stackoverflow.com/questions/30261541/slow-stochastic-implementation-in-python-pandas  
+Name/status/date: Created 12/25/2017  
+  
+* Add class Stock definition in new file lib/stock.py.  Class initialization accepts a ticker symbol as a parameter.  On initialization, the Stock class will store its 150-day historical data in self.historical_data.  
 Name/status/date: Created 12/25/2017  
 
