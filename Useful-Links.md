@@ -1,3 +1,6 @@
+GitHub Pull Request procedure:  
+https://help.github.com/articles/creating-a-pull-request/  
+  
 Bulky stochastic mean reversion Proof of Concept:  
 https://www.quantopian.com/algorithms/5886ae9c92772f000d5bf0b4  
   
