@@ -6,3 +6,5 @@ Stage: useful after initial development
   
 * _See if there is a way to identify or store the transactions made by an algorithm_  This would assist with algorithm performance tracking.  
   
+* _Consider profitable methods of hedging to make gains when the stop loss would normally result in a loss_  
+  
