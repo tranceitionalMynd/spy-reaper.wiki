@@ -30,10 +30,10 @@ https://help.github.com/articles/github-glossary/
 * _Make your first pull request_.  Push your first branch with your GUI or via the terminal with "git push --set-upstream origin BRANCH_NAME". After pushing, create a pull request.  
 https://help.github.com/articles/creating-a-pull-request/  
   
-* **ADVANCED** If you would like to experiment with the TWS API, or see the algorithmic trading program in action (coming soon!) install IB's Trader Workstation or IB Gateway and use the guest login option.  
+* **ADVANCED** If you would like to experiment with the TWS API, or see the algorithmic trading program in action, install IB's Trader Workstation or IB Gateway and use the guest login option.  
 https://www.interactivebrokers.com/en/index.php?f=16040
   
-* **ADVANCED** If you would like to see backtests (tests against historical stock market data) of the algorithmic trading program, or research your own trading algorithms, sign up for an account on Quantopian.  Ask for a collaboration invitation to see the Proof of Concept algorithms (balgorithms which this project is based off of).  
+* **ADVANCED** If you would like to see backtests (tests against historical stock market data) of the algorithmic trading program, or research your own trading algorithms, sign up for an account on Quantopian.  Ask for a collaboration invitation to see the Proof of Concept algorithms (algorithms which this project is based off of).  
 https://www.quantopian.com/users/sign_up
 
 * **ADVANCED** If you would like to test the algorithm on your own personal paper trading stock account, sign up for and fund an Interactive Broker's account.  See the guide for enabling the TWS API connections in Trader Workstation.  Cash trading is optional and will come later after testing with paper trading accounts.  
