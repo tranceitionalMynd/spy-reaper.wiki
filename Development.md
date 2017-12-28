@@ -21,7 +21,7 @@ Name/status/date: Jamiel/assigned/12-26-2017
 Name/status/date: Michael/Completed/12-27-2017  
   
 * **4.** _Add TWS server version check to system sanity checks._  The TWS server version can be queried with: EClient.serverVersion.  
-Name/status/date: Created 12/25/2017  
+Name/status/date: Michael/assigned/12/26/2017  
 
 * **5.** _Add class Data definition in new file lib/data.py._ Class initialization accepts a ticker symbol as a parameter, which it stores as self.ticker.  Add a method, Data.historical(), which returns 150 day historical data using Google Finance API.    
 Reference: https://chrisconlan.com/download-historical-stock-data-google-r-python/  
