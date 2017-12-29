@@ -15,7 +15,7 @@ Currently available options should be:
   
 * **2.** _Add unit test directory and first unit test using the unittest module._  The first unit test should assert that the system sanity check function does not raise an ExceptionError.  
 Reference: https://docs.python.org/3/library/unittest.html  
-Name/status/date: Jamiel/assigned/12-26-2017  
+Name/status/date: Created/Tyler/12-24-2017  
   
 * **3.** ~~_Add TWS API version check to system sanity checks_~~.  The TWS API version can be queried with ibapi.get_version_string().  The TWS API version string should be 9.73.2.  
 Name/status/date: Michael/Completed/12-27-2017  
