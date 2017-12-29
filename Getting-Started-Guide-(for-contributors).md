@@ -30,6 +30,9 @@ https://help.github.com/articles/github-glossary/
 * _Make your first pull request_.  Push your first branch with your GUI or via the terminal with "git push --set-upstream origin BRANCH_NAME". After pushing, create a pull request.  
 https://help.github.com/articles/creating-a-pull-request/  
   
+* _Plan your first assignment_.  Check the development page and see if there are any task numbers you would be comfortable with, or, even better, excited about, implementing.  Chat with Tyler if nothing looks good- or good ones are taken- and see if he has some project ideas for you.  Tasks should be challenging enough that you can learn something new, but not so much that you feel overwhelmed. **Once you know what you'd like to do, check in with Tyler or edit the development page yourself adding the date, your name, and "Assigned" as the task's state**.  
+https://github.com/tranceitionalMynd/spy-reaper/wiki/Development
+  
 * **ADVANCED** If you would like to experiment with the TWS API, or see the algorithmic trading program in action, install IB's Trader Workstation or IB Gateway and use the guest login option.  
 https://www.interactivebrokers.com/en/index.php?f=16040
   
