@@ -75,3 +75,7 @@ Desired portfolio percentage provided by the stock
 Margin requirements  
 Rounding down to the nearest whole share  
 Name/status/date: Created 12/25/2017  
+  
+* **19.** _Add continuous integration to the repo_.  Run unit tests and a trailing whitespace check on pull requests.  Tyler can host a Jenkins server if necessary.  
+Name/status/date: Created/Tyler/12-29-2017. 
+  
