@@ -24,7 +24,8 @@ Name/status/date: Michael/Completed/12-27-2017
 Name/status/date: Michael/assigned/12/26/2017  
 
 * **5.** _Add class Data definition in new file lib/data.py._ Class initialization accepts a ticker symbol as a parameter, which it stores as self.ticker.  Add a method, Data.historical(), which returns 150 day historical data using Google Finance API.    
-Reference: https://chrisconlan.com/download-historical-stock-data-google-r-python/  
+Reference: https://chrisconlan.com/download-historical-stock-data-google-r-python/
+https://www.alphavantage.co/    
 Name/status/date: Created 12/25/2017  
 **NEXT**: store 150-day historical data locally in a database
 
