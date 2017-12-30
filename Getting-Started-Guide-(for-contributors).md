@@ -9,7 +9,7 @@ https://github.com/join
 * _Download and install Python3_. Python3 is required by the TWS API.  
 https://www.python.org/downloads/
   
-* _Download and install the TWS API_; **Make sure you install the LATEST version**.  Special instructions for Mac/Linux only: unzip the archive under /opt/twsapi/. Move pythonclient (it's under a couple of subdirectories) directly under /opt/twsapi.  Other unzipped directories can be safely deleted.  
+* _Download and install the TWS API_; **Make sure you install the LATEST version, 9.73**.  Special instructions for Mac/Linux only: unzip the archive under /opt/twsapi/. Move pythonclient (it's under a couple of subdirectories) directly under /opt/twsapi.  Other unzipped directories can be safely deleted.  
 http://interactivebrokers.github.io/#
   
 * _Clone the spy-reaper Git repo onto your development PC_.  
