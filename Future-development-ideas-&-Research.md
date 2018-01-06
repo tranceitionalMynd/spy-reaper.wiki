@@ -8,6 +8,6 @@ Stage: useful after initial development
   
 * _Consider profitable methods of hedging_ to make gains when the stop loss would normally result in a loss  
   
-* _Add an API for returning calculations on data and account information_.  Requests for data will be received on a socket or other mechanism for IPC.  Consider implementing a RESTful API or simply providing JSON format information over the socket.  
+* _Add an API for returning calculations on data and account information_.  Requests for data will be received on a socket or other mechanism for IPC.  Consider implementing a RESTful API or simply providing JSON format information over the socket. Consider necessary security measures.  
 
 
