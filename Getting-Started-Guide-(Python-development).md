@@ -3,13 +3,13 @@ To contribute to SPY Reaper, you'll need to follow some ordinary steps for getti
 * _Download and install Skype_; _Add the repo owner as a contact on Skype_: tranceitionalMynd  
 https://www.skype.com/en/get-skype/
 
-* _Sign up for a GitHub user account_; _Send your username on Skype to get added as a contributor to the repo_  
+* _Sign up for a GitHub user account_. _Send your username on Skype to get added as a contributor to the repo_  
 https://github.com/join
   
 * _Download and install Python3_. Python3 is required by the TWS API.  
 https://www.python.org/downloads/
   
-* _Download and install the TWS API_; **Make sure you install a version higher than or equal to 9.73**.  Special instructions for Mac/Linux only: unzip the archive under /opt/twsapi/. Move pythonclient (it's under a couple of subdirectories) directly under /opt/twsapi.  Other unzipped directories can be safely deleted.  
+* _Download and install the TWS API_. **Make sure you install a version higher than or equal to 9.73**.  Special instructions for Mac/Linux only: unzip the archive under /opt/twsapi/. Move pythonclient (it's under a couple of subdirectories) directly under /opt/twsapi.  Other unzipped directories can be safely deleted.  
 http://interactivebrokers.github.io/#
   
 * _Clone the spy-reaper Git repo onto your development PC_.  
